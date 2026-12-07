@@ -1,6 +1,6 @@
 import mongoose, { schema } from "mongoose";
 
-const userschema = new schema(
+const Userschema = new schema(
   {
     username: {
       type: String,
@@ -31,4 +31,4 @@ const userschema = new schema(
   },
 );
 
-export const user = mongoose.model("user", userschema);
+export const User = mongoose.model("User", Userschema);
